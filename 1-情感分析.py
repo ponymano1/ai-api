@@ -11,6 +11,7 @@ from dashscope.api_entities.dashscope_response import Role
 
 # 从环境变量中，获取 DASHSCOPE_API_KEY
 api_key = os.environ.get('DASHSCOPE_API_KEY')
+
 dashscope.api_key = api_key
 
 # 封装模型响应函数
